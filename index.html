@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ترياق | صحتك .. أقرب إليك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =====================================================================
+       Header / Navbar
+       ===================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="brand" aria-label="ترياق - الرئيسية">
+        <span class="brand-icon">
+          <svg width="44" height="44" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 12H13.5L17.2 28.5C17.5 29.9 18.7 31 20.1 31H35.5C36.9 31 38.1 30 38.4 28.6L41 17H15" stroke="#113545" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="20" y="9" width="16" height="14" rx="4" fill="#11B598"/>
+            <path d="M28 12.5V19.5M24.5 16H31.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="21" cy="36.5" r="2.6" fill="#113545"/>
+            <circle cx="34" cy="36.5" r="2.6" fill="#113545"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">ترياق</span>
+          <span class="brand-tagline">صحتك .. أقرب إليك</span>
+        </span>
+      </a>
+
+      <nav aria-label="التنقل الرئيسي">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+          <li><a href="#nearby" class="nav-link">الصيدليات</a></li>
+          <li><a href="#features" class="nav-link">عن ترياق</a></li>
+          <li><a href="#missing-medicine" class="nav-link">مساعدة</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-login" data-open-modal="authModal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+          <span>تسجيل الدخول</span>
+        </button>
+        <button type="button" class="btn-primary" data-open-modal="authModal">إنشاء حساب</button>
+      </div>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="فتح القائمة">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       Hero Section
+       ===================================================================== -->
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg-photo" aria-hidden="true"></div>
+      <div class="hero-bg-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="hero-eyebrow">شبكة صيدليات متصلة</p>
+            <h1 class="hero-title">
+              دواؤك <span class="accent">موجود..</span><br />
+              في صيدلية <span class="accent">قريبة</span>
+            </h1>
+            <p class="hero-desc">
+              ترياق يربط بين جميع الصيدليات في منطقتك.<br />
+              ليساعدك في العثور على الدواء المتوفر بسرعة وسهولة.
+            </p>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="network-graphic">
+              <div class="network-rings">
+                <div class="ring ring-1"></div>
+                <div class="ring ring-2"></div>
+                <div class="ring ring-3"></div>
+              </div>
+
+              <svg class="network-lines" viewBox="0 0 340 280" fill="none">
+                <line x1="170" y1="140" x2="170" y2="30" stroke="#11B598" stroke-opacity="0.45" stroke-width="1.6"/>
+                <line x1="170" y1="140" x2="296" y2="66" stroke="#11B598" stroke-opacity="0.45" stroke-width="1.6"/>
+                <line x1="170" y1="140" x2="314" y2="194" stroke="#11B598" stroke-opacity="0.45" stroke-width="1.6"/>
+                <line x1="170" y1="140" x2="76" y2="242" stroke="#11B598" stroke-opacity="0.45" stroke-width="1.6"/>
+                <line x1="170" y1="140" x2="32" y2="127" stroke="#11B598" stroke-opacity="0.45" stroke-width="1.6"/>
+                <line x1="170" y1="140" x2="70" y2="46" stroke="#11B598" stroke-opacity="0.45" stroke-width="1.6"/>
+              </svg>
+
+              <div class="center-capsule-hub">
+                <div class="capsule-3d"></div>
+              </div>
+
+              <!-- 6 Connected Pharmacy Nodes -->
+              <div class="node-pin node-1">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l1-5h16l1 5"/><path d="M5 9v11h14V9"/><path d="M12 12v5"/><path d="M9.5 14.5h5"/>
+                </svg>
+              </div>
+              <div class="node-pin node-2">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l1-5h16l1 5"/><path d="M5 9v11h14V9"/><path d="M12 12v5"/><path d="M9.5 14.5h5"/>
+                </svg>
+              </div>
+              <div class="node-pin node-3">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l1-5h16l1 5"/><path d="M5 9v11h14V9"/><path d="M12 12v5"/><path d="M9.5 14.5h5"/>
+                </svg>
+              </div>
+              <div class="node-pin node-4">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l1-5h16l1 5"/><path d="M5 9v11h14V9"/><path d="M12 12v5"/><path d="M9.5 14.5h5"/>
+                </svg>
+              </div>
+              <div class="node-pin node-5">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l1-5h16l1 5"/><path d="M5 9v11h14V9"/><path d="M12 12v5"/><path d="M9.5 14.5h5"/>
+                </svg>
+              </div>
+              <div class="node-pin node-6">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l1-5h16l1 5"/><path d="M5 9v11h14V9"/><path d="M12 12v5"/><path d="M9.5 14.5h5"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Search Bar -->
+        <div class="search-wrapper">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+            </span>
+            <input
+              type="text"
+              id="medicineSearchInput"
+              class="search-input"
+              placeholder="ابحث عن اسم الدواء..."
+              autocomplete="off"
+              aria-label="ابحث عن اسم الدواء"
+            />
+            <button type="button" class="btn-advanced-search" data-open-modal="advSearchModal">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="10" cy="10" r="7"/>
+                <line x1="21" y1="21" x2="15" y2="15"/>
+                <line x1="7" y1="10" x2="13" y2="10"/>
+                <line x1="10" y1="7" x2="10" y2="13"/>
+              </svg>
+              <span>بحث متقدم</span>
+            </button>
+          </div>
+          <div id="searchResultsDropdown" class="search-results-dropdown" role="listbox"></div>
+
+          <!-- Popular Medicines -->
+          <div class="popular-row">
+            <span class="popular-label">أشهر الأدوية</span>
+            <button type="button" class="med-chip">باراسيتامول</button>
+            <button type="button" class="med-chip">فيتامين د</button>
+            <button type="button" class="med-chip">مضاد حيوي</button>
+            <button type="button" class="med-chip">أدوية الضغط</button>
+            <button type="button" class="med-chip">أدوية السكر</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4-Column Features Section
+         ===================================================================== -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="5" r="2.5"/>
+                <circle cx="6" cy="18" r="2.5"/>
+                <circle cx="18" cy="18" r="2.5"/>
+                <line x1="10.8" y1="7.2" x2="7.2" y2="15.8"/>
+                <line x1="13.2" y1="7.2" x2="16.8" y2="15.8"/>
+                <line x1="8.5" y1="18" x2="15.5" y2="18"/>
+              </svg>
+            </div>
+            <h2 class="feature-title">صيدليات متصلة</h2>
+            <p class="feature-desc">جميع الصيدليات في شبكة واحدة لتسهيل الوصول للدواء.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10.5 20.5 19 12a4.95 4.95 0 1 0-7-7L3.5 13.5a4.95 4.95 0 1 0 7 7Z"/>
+                <path d="m8.5 8.5 7 7"/>
+              </svg>
+            </div>
+            <h2 class="feature-title">توافر الدواء</h2>
+            <p class="feature-desc">اعرف أين يتوفر الدواء قبل الذهاب.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <h2 class="feature-title">أقرب صيدلية</h2>
+            <p class="feature-desc">ابحث عن أقرب صيدلية من موقعك.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h2 class="feature-title">آمن وموثوق</h2>
+            <p class="feature-desc">معلومات دقيقة من مصادر رسمية ومعتمدة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         Nearby Pharmacies Section (List + Interactive Map)
+         ===================================================================== -->
+    <section class="nearby-section" id="nearby">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-header-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+            </svg>
+          </span>
+          <h2 class="section-title">الصيدليات الأقرب إليك</h2>
+        </div>
+
+        <div class="nearby-grid">
+          <!-- Pharmacy List -->
+          <div class="pharmacy-list-col">
+            <article class="pharmacy-card active" data-id="hayat">
+              <div class="pharmacy-card-start">
+                <img src="../../brain/5b7993f2-3c17-4869-9e8d-bb30f3d4b791/pharmacy_1_1796416769656.jpg" alt="واجهة صيدلية الحياة" class="pharmacy-thumb" />
+                <div class="pharmacy-info">
+                  <h3 class="pharmacy-name">صيدلية الحياة</h3>
+                  <span class="pharmacy-distance">1.2 كم</span>
+                </div>
+              </div>
+              <div class="pharmacy-card-end">
+                <span class="status-badge available">متوفر</span>
+                <span class="card-chevron" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"/>
+                  </svg>
+                </span>
+              </div>
+            </article>
+
+            <article class="pharmacy-card" data-id="noor">
+              <div class="pharmacy-card-start">
+                <img src="../../brain/5b7993f2-3c17-4869-9e8d-bb30f3d4b791/pharmacy_2_1796416801522.jpg" alt="واجهة صيدلية نور" class="pharmacy-thumb" />
+                <div class="pharmacy-info">
+                  <h3 class="pharmacy-name">صيدلية نور</h3>
+                  <span class="pharmacy-distance">2.4 كم</span>
+                </div>
+              </div>
+              <div class="pharmacy-card-end">
+                <span class="status-badge available">متوفر</span>
+                <span class="card-chevron" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"/>
+                  </svg>
+                </span>
+              </div>
+            </article>
+
+            <article class="pharmacy-card" data-id="rahma">
+              <div class="pharmacy-card-start">
+                <img src="../../brain/5b7993f2-3c17-4869-9e8d-bb30f3d4b791/pharmacy_3_1796416825819.jpg" alt="واجهة صيدلية الرحمة" class="pharmacy-thumb" />
+                <div class="pharmacy-info">
+                  <h3 class="pharmacy-name">صيدلية الرحمة</h3>
+                  <span class="pharmacy-distance">3.1 كم</span>
+                </div>
+              </div>
+              <div class="pharmacy-card-end">
+                <span class="status-badge partial">صرف جزئي</span>
+                <span class="card-chevron" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"/>
+                  </svg>
+                </span>
+              </div>
+            </article>
+
+            <article class="pharmacy-card" data-id="shifa">
+              <div class="pharmacy-card-start">
+                <img src="../../brain/5b7993f2-3c17-4869-9e8d-bb30f3d4b791/pharmacy_4_1796416866846.jpg" alt="واجهة صيدلية الشفاء" class="pharmacy-thumb" />
+                <div class="pharmacy-info">
+                  <h3 class="pharmacy-name">صيدلية الشفاء</h3>
+                  <span class="pharmacy-distance">4.8 كم</span>
+                </div>
+              </div>
+              <div class="pharmacy-card-end">
+                <span class="status-badge unavailable">غير متوفر</span>
+                <span class="card-chevron" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"/>
+                  </svg>
+                </span>
+              </div>
+            </article>
+
+            <a href="#nearby" class="view-all-link" data-open-modal="advSearchModal">
+              <span>عرض جميع الصيدليات</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="19" y1="12" x2="5" y2="12"/>
+                <polyline points="12 19 5 12 12 5"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Interactive Map -->
+          <div class="map-card">
+            <div class="map-canvas" id="mapCanvas">
+              <!-- Clean Stylized Vector Street & River Map -->
+              <svg class="map-svg-bg" viewBox="0 0 640 420" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <rect width="640" height="420" fill="#EDF3F5"/>
+                <!-- Green Parks -->
+                <path d="M50 30 L170 25 L195 110 L75 130 Z" fill="#DCF1E8"/>
+                <path d="M350 220 L480 205 L495 310 L370 330 Z" fill="#DFF2EA"/>
+                <path d="M520 40 L630 50 L620 155 L515 140 Z" fill="#E3F3EC"/>
+                <!-- River Nile Curve -->
+                <path d="M235 -10 C215 95, 290 155, 235 235 C180 315, 240 375, 210 435" stroke="#CBE3F4" stroke-width="34" fill="none" stroke-linecap="round"/>
+                <!-- Secondary Water Channel -->
+                <path d="M0 300 C85 280, 140 325, 218 270" stroke="#D5E9F6" stroke-width="14" fill="none"/>
+                <!-- Major Roads -->
+                <path d="M-10 90 L650 130" stroke="#FFFFFF" stroke-width="10"/>
+                <path d="M-10 215 L650 185" stroke="#FFFFFF" stroke-width="12"/>
+                <path d="M120 -10 L95 430" stroke="#FFFFFF" stroke-width="9"/>
+                <path d="M335 -10 L380 430" stroke="#FFFFFF" stroke-width="11"/>
+                <path d="M510 -10 L470 430" stroke="#FFFFFF" stroke-width="9"/>
+                <path d="M-10 340 L650 320" stroke="#FFFFFF" stroke-width="8"/>
+                <!-- Minor Streets -->
+                <g stroke="#F8FAFB" stroke-width="4">
+                  <line x1="20" y1="150" x2="620" y2="155"/>
+                  <line x1="30" y1="270" x2="610" y2="255"/>
+                  <line x1="190" y1="10" x2="175" y2="410"/>
+                  <line x1="440" y1="10" x2="430" y2="410"/>
+                  <line x1="570" y1="10" x2="555" y2="410"/>
+                </g>
+                <!-- Subtle Map Grid Blocks -->
+                <rect x="290" y="55" width="44" height="32" rx="4" fill="#E4ECEF"/>
+                <rect x="405" y="135" width="52" height="38" rx="4" fill="#E4ECEF"/>
+                <rect x="135" y="235" width="48" height="36" rx="4" fill="#E4ECEF"/>
+              </svg>
+
+              <!-- Floating Popover -->
+              <div class="map-popover" id="mapPopover" style="top: 48%; left: 54%;">
+                <div class="map-popover-name" id="popoverName">صيدلية الحياة</div>
+                <div class="map-popover-dist" id="popoverDist">1.2 كم</div>
+                <span class="status-badge available" id="popoverStatus">متوفر</span>
+              </div>
+
+              <!-- Map Pins -->
+              <button type="button" class="map-pin active" data-id="hayat" style="top: 48%; left: 54%;" aria-label="صيدلية الحياة">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                  <line x1="12" y1="6" x2="12" y2="18"/>
+                  <line x1="6" y1="12" x2="18" y2="12"/>
+                </svg>
+              </button>
+
+              <button type="button" class="map-pin" data-id="noor" style="top: 44%; left: 19%;" aria-label="صيدلية نور">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l1-5h16l1 5"/><path d="M5 9v11h14V9"/><path d="M12 12v5"/><path d="M9.5 14.5h5"/>
+                </svg>
+              </button>
+
+              <button type="button" class="map-pin" data-id="rahma" style="top: 65%; left: 36%;" aria-label="صيدلية الرحمة">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l1-5h16l1 5"/><path d="M5 9v11h14V9"/><path d="M12 12v5"/><path d="M9.5 14.5h5"/>
+                </svg>
+              </button>
+
+              <button type="button" class="map-pin" data-id="shifa" style="top: 81%; left: 78%;" aria-label="صيدلية الشفاء">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l1-5h16l1 5"/><path d="M5 9v11h14V9"/><path d="M12 12v5"/><path d="M9.5 14.5h5"/>
+                </svg>
+              </button>
+
+              <!-- Additional Network Pharmacy Pins -->
+              <button type="button" class="map-pin" style="top: 22%; left: 31%;" aria-label="صيدلية شريكة">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l1-5h16l1 5"/><path d="M5 9v11h14V9"/><path d="M12 12v5"/><path d="M9.5 14.5h5"/>
+                </svg>
+              </button>
+
+              <button type="button" class="map-pin" style="top: 40%; left: 84%;" aria-label="صيدلية شريكة">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l1-5h16l1 5"/><path d="M5 9v11h14V9"/><path d="M12 12v5"/><path d="M9.5 14.5h5"/>
+                </svg>
+              </button>
+
+              <button type="button" class="map-pin" style="top: 58%; left: 67%;" aria-label="صيدلية شريكة">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l1-5h16l1 5"/><path d="M5 9v11h14V9"/><path d="M12 12v5"/><path d="M9.5 14.5h5"/>
+                </svg>
+              </button>
+
+              <button type="button" class="map-pin" style="top: 86%; left: 29%;" aria-label="صيدلية شريكة">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l1-5h16l1 5"/><path d="M5 9v11h14V9"/><path d="M12 12v5"/><path d="M9.5 14.5h5"/>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Zoom & Locate Controls -->
+            <div class="map-controls">
+              <div class="map-ctrl-group">
+                <button type="button" class="map-ctrl-btn" id="zoomInBtn" aria-label="تكبير الخريطة">+</button>
+                <button type="button" class="map-ctrl-btn" id="zoomOutBtn" aria-label="تصغير الخريطة">−</button>
+              </div>
+              <button type="button" class="map-locate-btn" id="locateBtn" aria-label="تحديد موقعي الحالي">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         Missing Medicine Banner
+         ===================================================================== -->
+    <section class="cta-section" id="missing-medicine">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-bg-image" aria-hidden="true"></div>
+          <div class="cta-bg-overlay" aria-hidden="true"></div>
+
+          <div class="cta-content">
+            <h2 class="cta-title">دواء مش موجود؟</h2>
+            <p class="cta-desc">أخبرنا بالدواء الناقص وسنبحث لك عنه في أقرب صيدلية متوفرة.</p>
+            <button type="button" class="btn-cta-mint" data-open-modal="missingMedModal">
+              <span>ابحث الآن</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="19" y1="12" x2="5" y2="12"/>
+                <polyline points="12 19 5 12 12 5"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       Footer
+       ===================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-mission">معاً.. نصل إلى صحة أفضل من خلال شبكة صيدليات متصلة</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">معلومات التواصل</h3>
+          <ul class="footer-list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <a href="mailto:info@teriak.com">info@teriak.com</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span dir="ltr">+20 123 456 7890</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>مصر</span>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">روابط سريعة</h3>
+          <ul class="footer-list">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#nearby">الصيدليات</a></li>
+            <li><a href="#features">عن ترياق</a></li>
+            <li><a href="#missing-medicine">مساعدة</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-brand-col">
+          <a href="#home" class="brand brand--light">
+            <span class="brand-icon">
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 12H13.5L17.2 28.5C17.5 29.9 18.7 31 20.1 31H35.5C36.9 31 38.1 30 38.4 28.6L41 17H15" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="20" y="9" width="16" height="14" rx="4" fill="#11B598"/>
+                <path d="M28 12.5V19.5M24.5 16H31.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="21" cy="36.5" r="2.6" fill="#FFFFFF"/>
+                <circle cx="34" cy="36.5" r="2.6" fill="#FFFFFF"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">ترياق</span>
+              <span class="brand-tagline">صحتك .. أقرب إليك</span>
+            </span>
+          </a>
+
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="يوتيوب">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="إنستغرام">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="إكس">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="فيسبوك">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>2025 ترياق. جميع الحقوق محفوظة.</span>
+        <div class="footer-legal">
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">الشروط والأحكام</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       Modals (Advanced Search, Missing Medicine, Auth)
+       ===================================================================== -->
+  <div class="modal-backdrop" id="advSearchModal" role="dialog" aria-modal="true" aria-labelledby="advModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="إغلاق">&times;</button>
+      <h3 class="modal-title" id="advModalTitle">بحث متقدم عن الدواء</h3>
+      <p class="modal-subtitle">حدد المنطقة الجغرافية أو حالة التوافر لتضييق نطاق النتائج.</p>
+      <form id="advSearchForm">
+        <div class="form-group">
+          <label class="form-label" for="advMedName">اسم الدواء أو المادة الفعالة</label>
+          <input type="text" id="advMedName" class="form-control" placeholder="مثال: أوجمنتين 1 جم" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="advArea">المنطقة / الحي</label>
+          <select id="advArea" class="form-control">
+            <option>الدقي والمهندسين</option>
+            <option>المعادي</option>
+            <option>مدينة نصر</option>
+            <option>مصر الجديدة</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary" style="width: 100%; margin-top: 8px;">تطبيق البحث</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="missingMedModal" role="dialog" aria-modal="true" aria-labelledby="missingModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="إغلاق">&times;</button>
+      <h3 class="modal-title" id="missingModalTitle">الإبلاغ عن دواء غير متوفر</h3>
+      <p class="modal-subtitle">أدخل بيانات الدواء المطلوب وسنبحث لك في أقرب صيدلية متوفرة.</p>
+      <form id="missingMedForm">
+        <div class="form-group">
+          <label class="form-label" for="missingMedName">اسم الدواء والتركيز</label>
+          <input type="text" id="missingMedName" class="form-control" placeholder="مثال: إنسولين لانتوس" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="missingPhone">رقم الهاتف للتواصل</label>
+          <input type="tel" id="missingPhone" class="form-control" placeholder="01000000000" required />
+        </div>
+        <button type="submit" class="btn-cta-mint" style="width: 100%; justify-content: center; margin-top: 8px;">إرسال طلب البحث</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="إغلاق">&times;</button>
+      <h3 class="modal-title" id="authModalTitle">تسجيل الدخول إلى ترياق</h3>
+      <p class="modal-subtitle">تابع طلبات الأدوية الناقصة واحفظ صيدلياتك المفضلة.</p>
+      <form id="authForm">
+        <div class="form-group">
+          <label class="form-label" for="authEmail">البريد الإلكتروني أو رقم الهاتف</label>
+          <input type="text" id="authEmail" class="form-control" placeholder="name@example.com" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="authPass">كلمة المرور</label>
+          <input type="password" id="authPass" class="form-control" placeholder="••••••••" required />
+        </div>
+        <button type="submit" class="btn-primary" style="width: 100%; margin-top: 8px;">دخول</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
